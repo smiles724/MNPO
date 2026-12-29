@@ -21,8 +21,8 @@ class MNPOTrainer(SimPOTrainer):
         self.eta = float(args.eta)
         self.beta = float(args.beta)
         self.max_history_t = int(args.max_history_t)
-        if getattr(args, "history_weights", None):
-            self.weights = list(args.history_weights)
+        if getattr(args, "weights", None):
+            self.weights = list(args.weights)
         else:
             self.weights = [1.0 for _ in range(self.max_history_t)]
 
